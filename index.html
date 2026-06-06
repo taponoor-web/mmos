@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     
-    <!-- Google tag (gtag.js) - كود التتبع الجديد -->
+    <!-- Google tag (gtag.js) - كود التتبع الرئيسي -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16663483973"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -13,7 +13,7 @@
       gtag('config', 'AW-16663483973');
     </script>
 
-    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page -->
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page (الأول) -->
     <script>
     function gtag_report_conversion(url) {
       var callback = function () {
@@ -29,8 +29,26 @@
       });
       return false;
     }
+    </script>
 
-    // دالة معالجة مكالمات الهاتف بشكل آمن للايفون مع تتبع التحويل
+    <!-- Event snippet for نقرة صادرة إلى الخارج 2 conversion page (الثاني) -->
+    <script>
+    function gtag_report_conversion_2(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-16663483973/CZYtCJ7inbocEMWs4ok-',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+
+    <!-- دالة معالجة مكالمات الهاتف بشكل آمن للايفون مع تتبع التحويل (كلا الحدثين) -->
+    <script>
     function makePhoneCall(phoneNumber) {
       var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
       if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
@@ -42,12 +60,33 @@
       }
       var telUrl = 'tel:' + cleanNumber;
       
-      // استخدام دالة التتبع الجديدة
+      // تتبع كلا الحدثين للمكالمات الهاتفية
       if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(telUrl);
-      } else {
-        window.location.href = telUrl;
       }
+      if (typeof gtag_report_conversion_2 === 'function') {
+        gtag_report_conversion_2(telUrl);
+      }
+      
+      // تأخير بسيط لضمان تنفيذ التتبع
+      setTimeout(function() {
+        window.location.href = telUrl;
+      }, 100);
+      
+      return false;
+    }
+
+    // دالة معالجة روابط واتساب مع تتبع كلا الحدثين
+    function trackWhatsAppClick(url) {
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(url);
+      }
+      if (typeof gtag_report_conversion_2 === 'function') {
+        gtag_report_conversion_2(url);
+      }
+      setTimeout(function() {
+        window.open(url, '_blank');
+      }, 100);
       return false;
     }
     </script>
@@ -733,7 +772,7 @@
                 <i class="fas fa-phone-volume"></i>
                 اتصل الآن
             </button>
-            <button class="hero-btn whatsapp-btn" onclick="window.open('https://wa.me/96565616135', '_blank'); gtag_report_conversion('https://wa.me/96565616135');">
+            <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick('https://wa.me/96565616135')">
                 <i class="fab fa-whatsapp"></i>
                 واتساب فوري
             </button>
@@ -946,7 +985,7 @@
         <button class="floating-btn floating-secondary" onclick="makePhoneCall('65616135')">
             <i class="fas fa-phone-volume"></i> اتصال فوري
         </button>
-        <button class="floating-btn floating-whatsapp" onclick="window.open('https://wa.me/96565616135', '_blank'); gtag_report_conversion('https://wa.me/96565616135');">
+        <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick('https://wa.me/96565616135')">
             <i class="fab fa-whatsapp"></i> واتساب
         </button>
     </div>
@@ -960,17 +999,20 @@
     <script>
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            // تتبع تحويل نموذج الاتصال
+            // تتبع تحويل نموذج الاتصال (كلا الحدثين)
             gtag('event', 'conversion', {
                 'send_to': 'AW-16663483973/4XXBCJmki7kcEMWs4ok-',
                 'value': 1.0,
                 'currency': 'USD'
             });
+            gtag('event', 'conversion', {
+                'send_to': 'AW-16663483973/CZYtCJ7inbocEMWs4ok-'
+            });
             alert('شكراً لتواصلكم مع خدمة قص خرسانة الكويت! سنقوم بالاتصال بكم لتأكيد الطلب وتحديد موعد المعاينة المجانية في أقرب وقت.');
             this.reset();
         });
         
-        // دالة معالجة المكالمات (مع دعم iPhone)
+        // دالة معالجة المكالمات (مع دعم iPhone وتتبع كلا الحدثين)
         function makePhoneCall(phoneNumber) {
             var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
             if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
@@ -981,7 +1023,32 @@
                 }
             }
             var telUrl = 'tel:' + cleanNumber;
-            gtag_report_conversion(telUrl);
+            
+            // تتبع كلا الحدثين
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion(telUrl);
+            }
+            if (typeof gtag_report_conversion_2 === 'function') {
+                gtag_report_conversion_2(telUrl);
+            }
+            
+            setTimeout(function() {
+                window.location.href = telUrl;
+            }, 100);
+            return false;
+        }
+        
+        // دالة تتبع واتساب
+        function trackWhatsAppClick(url) {
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion(url);
+            }
+            if (typeof gtag_report_conversion_2 === 'function') {
+                gtag_report_conversion_2(url);
+            }
+            setTimeout(function() {
+                window.open(url, '_blank');
+            }, 100);
             return false;
         }
         
