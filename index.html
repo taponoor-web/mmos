@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    
+    <!-- Google tag (gtag.js) - كود التتبع الجديد -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16663483973"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-16663483973');
+    </script>
+
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-16663483973/4XXBCJmki7kcEMWs4ok-',
+          'value': 1.0,
+          'currency': 'USD',
+          'event_callback': callback
+      });
+      return false;
+    }
+
+    // دالة معالجة مكالمات الهاتف بشكل آمن للايفون مع تتبع التحويل
+    function makePhoneCall(phoneNumber) {
+      var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+        if (cleanNumber.startsWith('965')) {
+          cleanNumber = '+' + cleanNumber;
+        } else {
+          cleanNumber = '+965' + cleanNumber;
+        }
+      }
+      var telUrl = 'tel:' + cleanNumber;
+      
+      // استخدام دالة التتبع الجديدة
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(telUrl);
+      } else {
+        window.location.href = telUrl;
+      }
+      return false;
+    }
+    </script>
+
+    <!-- بيانات منظمة لتحسين SEO لخدمات قص خرسانة الكويت -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "قص خرسانة الكويت - فتح كور وتكسير خرسانة",
+        "description": "قص خرسانة الكويت بأفضل الأسعار - قص الخرسانة بالليزر، فتح كور، فتحات كور، تكسير خرسانة، قص طوفة، مقاول تكسير محترف في جميع مناطق الكويت.",
+        "telephone": "+96565616135",
+        "areaServed": "Kuwait",
+        "serviceType": "قص خرسانة - قص خرسانة بالليزر - فتح كور - فتحات كور - قص طوفة - تكسير خرسانة - مقاول تكسير الكويت",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "Kuwait"
+        }
+    }
+    </script>
+
+    <title>قص خرسانة الكويت | فتح كور وتكسير خرسانة | اتصل 65616135</title>
+    <meta name="description" content="قص خرسانة الكويت ✔ قص خرسانة بالليزر ✔ فتح كور ✔ فتحات كور ✔ تكسير خرسانة ✔ قص طوفة ✔ مقاول تكسير محترف ✔ سرعة في الإنجاز ✔ أفضل الأسعار في الكويت ✔ اتصل الآن 65616135">
+    <meta name="keywords" content="قص خرسانة الكويت, قص خرسانة بالليزر, فتح كور, فتحات كور, تكسير خرسانة, قص طوفة, مقاول تكسير الكويت, شركة قص خرسانة">
+    <meta name="location" content="Kuwait">
+
+    <!-- تحسين الخطوط والتحميل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-gray: #2C3E50;
+            --dark-gray: #1A252F;
+            --light-gray: #ECF0F1;
+            --accent-orange: #E67E22;
+            --accent-blue: #2980B9;
+            --concrete-red: #C0392B;
+            --call-green: #27AE60;
+            --light-bg: #F8F9FA;
+            --text-dark: #2C3E50;
+            --metal-dark: #34495E;
+            --highlight-yellow: #F39C12;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        body {
+            background: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .scrolling-banner {
+            background: var(--dark-gray);
+            color: white;
+            padding: 12px 0;
+            overflow: hidden;
+            font-weight: 700;
+            font-size: 0.9rem;
+            border-bottom: 2px solid var(--accent-orange);
+        }
+        
+        .scrolling-content {
+            display: inline-block;
+            white-space: nowrap;
+            animation: scroll 20s linear infinite;
+            padding-left: 100%;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        .navbar {
+            background: var(--primary-gray);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 1.6rem;
+            color: var(--accent-orange);
+            font-weight: 900;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        
+        .phone-display {
+            color: var(--accent-orange);
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+            background: rgba(255,255,255,0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+        }
+        
+        .phone-display:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #2C3E50, #1A252F);
+            color: white;
+            padding: 8rem 2rem 10rem;
+            text-align: center;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(44, 62, 80, 0.88);
+        }
+        
+        .hero h1, .hero p, .hero-buttons {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 900;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: var(--light-gray);
+            font-weight: 500;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 3rem;
+        }
+        
+        .hero-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.9rem 1.8rem;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            background: var(--accent-orange);
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(230, 126, 34, 0.4);
+            will-change: transform;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .secondary-btn {
+            background: var(--accent-blue);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .services {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-gray);
+            font-size: 2rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-orange);
+            margin: 0.5rem auto 0;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--accent-orange);
+            will-change: transform;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent-orange);
+            margin-bottom: 1rem;
+        }
+        
+        .service-list {
+            padding-right: 20px;
+            line-height: 1.9;
+            font-size: 1rem;
+        }
+        
+        .service-list li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .service-list li::before {
+            content: "✓";
+            color: var(--accent-orange);
+            font-weight: bold;
+            position: absolute;
+            right: 0;
+        }
+        
+        .floating-btns {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            gap: 1rem;
+        }
+        
+        .floating-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1.1rem 2rem;
+            border-radius: 50px;
+            color: white;
+            background: var(--accent-orange);
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(230, 126, 34, 0.4);
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .floating-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .floating-secondary {
+            background: var(--accent-blue);
+        }
+        
+        .floating-whatsapp {
+            background: #25D366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .why-us {
+            padding: 5rem 2rem;
+            background: white;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 3rem auto 0;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent-orange);
+            margin-bottom: 1rem;
+        }
+        
+        .simple-footer {
+            background: var(--primary-gray);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        .simple-footer p {
+            margin: 0.5rem 0;
+            color: var(--light-gray);
+        }
+        
+        .footer-phone {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .footer-phone:hover {
+            transform: scale(1.05);
+            color: var(--accent-orange);
+        }
+        
+        .search-tags {
+            background-color: #f8f9fa;
+            padding: 25px;
+            text-align: center;
+            margin-top: 30px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .service-tag {
+            background: linear-gradient(135deg, #2C3E50 0%, #E67E22 100%);
+            padding: 10px 20px;
+            border-radius: 30px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: 2px solid #F39C12;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            cursor: default;
+            transition: transform 0.2s;
+        }
+        
+        .service-tag:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .types-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(to bottom, var(--light-bg), white);
+        }
+        
+        .types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .type-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border-bottom: 3px solid var(--accent-orange);
+        }
+        
+        .type-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .packages {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .package-card {
+            background: white;
+            padding: 2.5rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
+            border-top: 4px solid var(--accent-orange);
+        }
+        
+        .package-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .package-title {
+            font-size: 1.5rem;
+            color: var(--primary-gray);
+            margin-bottom: 1.5rem;
+        }
+        
+        .package-price {
+            font-size: 1.5rem;
+            color: var(--accent-orange);
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+        
+        .package-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .package-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .package-btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: var(--accent-orange);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .package-btn:hover {
+            background: var(--accent-blue);
+            transform: scale(1.05);
+        }
+        
+        .testimonials {
+            padding: 5rem 2rem;
+            background: white;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background: var(--light-bg);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--accent-orange);
+        }
+        
+        .contact-form {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: var(--accent-orange);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        .submit-btn:hover {
+            background: var(--accent-blue);
+            transform: scale(1.02);
+        }
+        
+        .gallery {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .gallery-item {
+            height: 200px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .expert-badge {
+            background: var(--accent-orange);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                padding: 6rem 1rem 8rem;
+                min-height: 60vh;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .services, .packages, .why-us, .testimonials, .contact-form, .gallery, .types-section {
+                padding: 3rem 1rem;
+            }
+            .floating-btns {
+                bottom: 1rem;
+                right: 1rem;
+            }
+            .floating-btn {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.9rem;
+            }
+            .navbar {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .logo {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scrolling-banner">
+        <div class="scrolling-content">
+            🔨 قص خرسانة الكويت | قص الخرسانة بالليزر | فتح كور وفتحات كور | تكسير خرسانة | قص طوفة | مقاول تكسير محترف | 📞 65616135 | خدمة سريعة لجميع مناطق الكويت
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">🔨 قص خرسانة الكويت - فتح كور وتكسير خرسانة</div>
+        <div class="phone-display" onclick="makePhoneCall('65616135')">
+            <i class="fas fa-phone"></i> 65616135
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="expert-badge">
+            <i class="fas fa-hard-hat"></i> قص خرسانة الكويت | قص بالليزر - فتح كور - تكسير خرسانة - قص طوفة
+        </div>
+        <h1>قص خرسانة الكويت | قص الخرسانة بالليزر - فتح كور - فتحات كور - تكسير خرسانة | 65616135</h1>
+        <p>نقدم أفضل خدمات قص وتكسير الخرسانة في الكويت: قص خرسانة بالليزر بدقة عالية، فتح كور بأقطار مختلفة، تكسير خرسانة للمنشآت، قص طوفة، ومقاول تكسير محترف - سرعة في الإنجاز وأسعار تنافسية.</p>
+        <div class="hero-buttons">
+            <button class="hero-btn secondary-btn" onclick="makePhoneCall('65616135')">
+                <i class="fas fa-phone-volume"></i>
+                اتصل الآن
+            </button>
+            <button class="hero-btn whatsapp-btn" onclick="window.open('https://wa.me/96565616135', '_blank'); gtag_report_conversion('https://wa.me/96565616135');">
+                <i class="fab fa-whatsapp"></i>
+                واتساب فوري
+            </button>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 class="section-title">خدماتنا المتخصصة في قص وتكسير الخرسانة بالكويت</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-cut service-icon"></i>
+                <h3>قص خرسانة بالليزر - دقة واحترافية</h3>
+                <ul class="service-list">
+                    <li>قص الخرسانة المسلحة بأحدث مناشير الليزر</li>
+                    <li>قص خرسانة للأرضيات والجدران والأسقف</li>
+                    <li>قص طوفة خرسانية بدقة متناهية</li>
+                    <li>قص خرسانة للفتحات والمناسيب</li>
+                    <li>تنفيذ جميع المقاسات المطلوبة</li>
+                    <li>سرعة فائقة دون إحداث اهتزازات ضارة</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-draw-polygon service-icon"></i>
+                <h3>فتح كور وفتحات كور - جميع الأقطار</h3>
+                <ul class="service-list">
+                    <li>فتح كور بأقطار مختلفة (من 1 سم حتى 50 سم)</li>
+                    <li>فتحات كور لتمرير مواسير الصرف والتكييف</li>
+                    <li>فتح كور للخرسانة المسلحة والطوب</li>
+                    <li>عمل فتحات دائرية ومربعة حسب الطلب</li>
+                    <li>حفر كور بزوايا مائلة عند الحاجة</li>
+                    <li>أفضل الأسعار لفتح الكور في الكويت</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hammer service-icon"></i>
+                <h3>تكسير خرسانة - مقاول تكسير محترف</h3>
+                <ul class="service-list">
+                    <li>تكسير خرسانة للأرضيات والجدران والأساسات</li>
+                    <li>هدم جزئي أو كلي للمنشآت الخرسانية</li>
+                    <li>تكسير خرسانة مسلحة وعادية بأحدث المعدات</li>
+                    <li>مقاول تكسير معتمد في جميع مناطق الكويت</li>
+                    <li>رفع الأنقاض وتسليم الموقع نظيفاً</li>
+                    <li>أسعار تنافسية مع ضمان الجودة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="types-section">
+        <h2 class="section-title">جميع حلول قص وتكسير الخرسانة التي نقدمها</h2>
+        <div class="types-grid">
+            <div class="type-item"><h3>قص خرسانة بالليزر</h3><p>أحدث تقنيات القص بالليزر بدقة عالية</p></div>
+            <div class="type-item"><h3>فتح كور</h3><p>فتحات كور بأقطار متنوعة وسرعة فائقة</p></div>
+            <div class="type-item"><h3>فتحات كور</h3><p>للمواسير والتهوية والتكييف</p></div>
+            <div class="type-item"><h3>قص طوفة</h3><p>قص الطوفة الخرسانية بدقة احترافية</p></div>
+            <div class="type-item"><h3>تكسير خرسانة</h3><p>تكسير جزئي أو كلي للمنشآت</p></div>
+            <div class="type-item"><h3>مقاول تكسير الكويت</h3><p>أفضل مقاول تكسير معتمد في الكويت</p></div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-building service-icon"></i>
+                <h3>قص خرسانة للمنشآت والمشاريع</h3>
+                <ul class="service-list">
+                    <li>قص خرسانة للمباني السكنية والتجارية</li>
+                    <li>خدمات قص للمصانع والمستودعات</li>
+                    <li>قص خرسانة للمواقف والطرق</li>
+                    <li>تجهيز فتحات المصاعد والسلالم</li>
+                    <li>قص خرسانة بمواصفات هندسية دقيقة</li>
+                    <li>إشراف مهندسين متخصصين للمشاريع الكبيرة</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tachometer-alt service-icon"></i>
+                <h3>سرعة في الإنجاز - خدمة فورية</h3>
+                <ul class="service-list">
+                    <li>الوصول خلال ساعة لجميع مناطق الكويت</li>
+                    <li>خدمة طوارئ 24 ساعة للقص والتكسير</li>
+                    <li>تجهيز كامل المعدات الحديثة</li>
+                    <li>أسعار شفافة بدون رسوم إضافية</li>
+                    <li>فريق فني مدرب وخبرة سنوات</li>
+                    <li>ضمان على جميع أعمال القص والتكسير</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-chart-line service-icon"></i>
+                <h3>حلول متكاملة للمقاولات والإنشاءات</h3>
+                <ul class="service-list">
+                    <li>استشارات فنية قبل البدء بالقص</li>
+                    <li>تحليل هيكلي للخرسانة قبل التكسير</li>
+                    <li>توفير كافة احتياجات مشاريع البناء</li>
+                    <li>التنسيق مع جميع التخصصات الأخرى</li>
+                    <li>تقارير فنية بعد الإنجاز</li>
+                    <li>خصومات خاصة للشركات والمقاولين</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2 class="section-title">معرض أعمال قص وتكسير الخرسانة في الكويت</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="قص خرسانة بالليزر في الكويت"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="فتح كور وتكسير خرسانة"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="مقاول تكسير الكويت"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="قص طوفة خرسانية"></div>
+        </div>
+    </section>
+
+    <section class="packages">
+        <h2 class="section-title">باقات خدمات قص وتكسير الخرسانة</h2>
+        <div class="packages-grid">
+            <div class="package-card">
+                <h3 class="package-title">باقة قص خرسانة بالليزر</h3>
+                <div class="package-price">أسعار اقتصادية</div>
+                <ul class="package-features">
+                    <li>قص خرسانة مسلحة بأحدث التقنيات</li>
+                    <li>دقة عالية وسرعة في التنفيذ</li>
+                    <li>معاينة مجانية للموقع</li>
+                    <li>ضمان على جودة القص</li>
+                    <li>خدمة ما بعد القص</li>
+                </ul>
+                <button class="package-btn" onclick="makePhoneCall('65616135')">طلب الخدمة</button>
+            </div>
+            <div class="package-card">
+                <h3 class="package-title">باقة فتح كور وفتحات كور</h3>
+                <div class="package-price">عروض تنافسية</div>
+                <ul class="package-features">
+                    <li>فتح كور بأقطار مختلفة حسب الطلب</li>
+                    <li>فتحات كور لجميع الأغراض</li>
+                    <li>فريق فني متخصص</li>
+                    <li>سرعة إنجاز قياسية</li>
+                    <li>أسعار خاصة للكميات الكبيرة</li>
+                </ul>
+                <button class="package-btn" onclick="makePhoneCall('65616135')">طلب الخدمة</button>
+            </div>
+            <div class="package-card">
+                <h3 class="package-title">باقة تكسير خرسانة شاملة</h3>
+                <div class="package-price">أفضل العروض السنوية</div>
+                <ul class="package-features">
+                    <li>تكسير خرسانة مسلحة وعادية</li>
+                    <li>هدم وإزالة الأنقاض بالكامل</li>
+                    <li>مقاول تكسير معتمد في الكويت</li>
+                    <li>ضمان شامل لمدة عام</li>
+                    <li>استشارات هندسية مجانية</li>
+                </ul>
+                <button class="package-btn" onclick="makePhoneCall('65616135')">طلب الخدمة</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <h2 class="section-title">لماذا تختار خدماتنا في قص وتكسير الخرسانة بالكويت؟</h2>
+        <div class="features">
+            <div class="feature-item"><i class="fas fa-certificate feature-icon"></i><h3>خبرة فنية</h3><p>فريق متخصص في قص وتكسير الخرسانة</p></div>
+            <div class="feature-item"><i class="fas fa-shield-alt feature-icon"></i><h3>ضمان شامل</h3><p>ضمان على جميع خدمات القص والتكسير</p></div>
+            <div class="feature-item"><i class="fas fa-clock feature-icon"></i><h3>خدمة 24 ساعة</h3><p>استجابة فورية لطلبات القص والتكسير</p></div>
+            <div class="feature-item"><i class="fas fa-wallet feature-icon"></i><h3>أسعار شفافة</h3><p>لا توجد رسوم خفية أو تكاليف إضافية</p></div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2 class="section-title">آراء عملائنا الكرام</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card"><p class="testimonial-text">"أفضل شركة قص خرسانة في الكويت، تعاملت معهم لفتح كور في منزلي، دقة عالية وسرعة في الإنجاز."</p><p class="testimonial-author">- محمد العتيبي</p></div>
+            <div class="testimonial-card"><p class="testimonial-text">"مقاول تكسير محترف، قاموا بتكسير خرسانة في مصنعنا باحترافية تامة، أنصح بهم بشدة."</p><p class="testimonial-author">- خالد الشمري</p></div>
+            <div class="testimonial-card"><p class="testimonial-text">"قص خرسانة بالليزر بدقة متناهية، فريق فني ممتاز وأسعار منافسة. شكراً لكم."</p><p class="testimonial-author">- نواف الصباح</p></div>
+        </div>
+    </section>
+
+    <section class="contact-form" id="contact">
+        <h2 class="section-title">طلب معاينة مجانية أو استشارة فنية لقص وتكسير الخرسانة</h2>
+        <div class="form-container">
+            <form id="contactForm">
+                <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" name="name" required></div>
+                <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" name="phone" required></div>
+                <div class="form-group"><label for="area">المنطقة بالكويت</label><input type="text" id="area" name="area" required></div>
+                <div class="form-group"><label for="service">نوع الخدمة المطلوبة</label>
+                    <select id="service" name="service" required>
+                        <option value="">اختر الخدمة</option>
+                        <option value="قص خرسانة بالليزر">قص خرسانة بالليزر</option>
+                        <option value="فتح كور وفتحات كور">فتح كور وفتحات كور</option>
+                        <option value="تكسير خرسانة">تكسير خرسانة</option>
+                        <option value="قص طوفة">قص طوفة</option>
+                        <option value="مقاول تكسير">مقاول تكسير</option>
+                    </select>
+                </div>
+                <div class="form-group"><label for="propertyType">نوع العقار / المنشأة</label>
+                    <select id="propertyType" name="propertyType"><option value="">اختر النوع</option><option value="منزل خاص">منزل خاص</option><option value="مبنى تجاري">مبنى تجاري</option><option value="مصنع / مستودع">مصنع / مستودع</option><option value="شركة مقاولات">شركة مقاولات</option><option value="مشروع حكومي">مشروع حكومي</option></select>
+                </div>
+                <div class="form-group"><label for="message">تفاصيل الطلب (نوع الخرسانة، المساحة، الموقع)</label><textarea id="message" name="message" placeholder="اذكر تفاصيل الطلب: نوع الخرسانة، الأبعاد المطلوبة، الموقع، أي تفاصيل إضافية..."></textarea></div>
+                <button type="submit" class="submit-btn">اطلب معاينة مجانية</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="search-tags">
+        <h3>كلمات بحث شائعة عن خدمات قص وتكسير الخرسانة في الكويت</h3>
+        <div class="tags-container">
+            <span class="service-tag">قص خرسانة الكويت</span><span class="service-tag">قص خرسانة بالليزر</span><span class="service-tag">فتح كور</span>
+            <span class="service-tag">فتحات كور</span><span class="service-tag">تكسير خرسانة</span><span class="service-tag">قص طوفة</span>
+            <span class="service-tag">مقاول تكسير الكويت</span><span class="service-tag">شركة قص خرسانة</span><span class="service-tag">تكسير خرسانة مسلحة</span>
+            <span class="service-tag">قص خرسانة للفتحات</span><span class="service-tag">مقاول تكسير معتمد</span>
+        </div>
+    </div>
+
+    <div class="floating-btns">
+        <button class="floating-btn floating-secondary" onclick="makePhoneCall('65616135')">
+            <i class="fas fa-phone-volume"></i> اتصال فوري
+        </button>
+        <button class="floating-btn floating-whatsapp" onclick="window.open('https://wa.me/96565616135', '_blank'); gtag_report_conversion('https://wa.me/96565616135');">
+            <i class="fab fa-whatsapp"></i> واتساب
+        </button>
+    </div>
+
+    <div class="simple-footer">
+        <p>قص خرسانة الكويت - قص الخرسانة بالليزر - فتح كور - فتحات كور - تكسير خرسانة - قص طوفة - مقاول تكسير الكويت - حلول متكاملة - ضمان شامل - خدمة سريعة لجميع مناطق الكويت</p>
+        <div class="footer-phone" onclick="makePhoneCall('65616135')"><i class="fas fa-phone"></i> 65616135</div>
+        <p>فريق فني خبرة كبيرة - أحدث المعدات - خدمة طوارئ 24 ساعة - أسعار تنافسية</p>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // تتبع تحويل نموذج الاتصال
+            gtag('event', 'conversion', {
+                'send_to': 'AW-16663483973/4XXBCJmki7kcEMWs4ok-',
+                'value': 1.0,
+                'currency': 'USD'
+            });
+            alert('شكراً لتواصلكم مع خدمة قص خرسانة الكويت! سنقوم بالاتصال بكم لتأكيد الطلب وتحديد موعد المعاينة المجانية في أقرب وقت.');
+            this.reset();
+        });
+        
+        // دالة معالجة المكالمات (مع دعم iPhone)
+        function makePhoneCall(phoneNumber) {
+            var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+                if (cleanNumber.startsWith('965')) {
+                    cleanNumber = '+' + cleanNumber;
+                } else {
+                    cleanNumber = '+965' + cleanNumber;
+                }
+            }
+            var telUrl = 'tel:' + cleanNumber;
+            gtag_report_conversion(telUrl);
+            return false;
+        }
+        
+        // دعم اللمس للايفون
+        var phoneElements = document.querySelectorAll('[onclick*="makePhoneCall"]');
+        phoneElements.forEach(function(el) {
+            el.addEventListener('touchstart', function(e) {
+                e.preventDefault();
+                var phoneNumber = this.getAttribute('onclick').match(/'([^']+)'/)[1];
+                makePhoneCall(phoneNumber);
+                return false;
+            });
+        });
+    </script>
+</body>
+</html>
